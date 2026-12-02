@@ -8,14 +8,14 @@
       "story": "A skirmisher who reads the battlefield at a sprint. Twister leans on speed, momentum, and small autonomous weapons to keep the enemy at bay. The Lights Out Ultimate launches a drone-delivered EMP that pulses to slow enemies before detonating to jam and damage them. Daredevil lets him reload faster while boosting, charge Boost Energy off drifting, and take less fall damage.",
       "compatibleTanks": [
         {
-          "name": "HSTV-L",
-          "image": "https://cdn7.heatlabs.net/tanks/hstv-l/hstv-l_icon.webp",
-          "slug": "hstv-l"
-        },
-        {
           "name": "M551A1",
           "image": "https://cdn7.heatlabs.net/tanks/m551a1/m551a1_icon.webp",
           "slug": "m551a1"
+        },
+        {
+          "name": "HSTV-L",
+          "image": "https://cdn7.heatlabs.net/tanks/hstv-l/hstv-l_icon.webp",
+          "slug": "hstv-l"
         }
       ]
     }

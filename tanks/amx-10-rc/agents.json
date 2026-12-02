@@ -8,14 +8,14 @@
       "story": "Patient, methodical, and dangerous from anywhere with line of sight. Hound studies a target until he knows exactly where to put the next shot, then proceeds to put it right there. The Hunting Time Ultimate fires a TV-guided missile that executes low-HP targets and traces everyone nearby. Hunter's Eye exposes critical zones on enemies in sight for two seconds.",
       "compatibleTanks": [
         {
-          "name": "Leopard 1A6A1",
-          "image": "https://cdn7.heatlabs.net/tanks/leopard-1a6a1/leopard-1a6a1_icon.webp",
-          "slug": "leopard-1a6a1"
-        },
-        {
           "name": "AMX-10 RC",
           "image": "https://cdn7.heatlabs.net/tanks/amx-10-rc/amx-10-rc_icon.webp",
           "slug": "amx-10-rc"
+        },
+        {
+          "name": "Leopard 1A6A1",
+          "image": "https://cdn7.heatlabs.net/tanks/leopard-1a6a1/leopard-1a6a1_icon.webp",
+          "slug": "leopard-1a6a1"
         }
       ]
     }
