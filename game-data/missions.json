@@ -463,7 +463,7 @@
 					],
 					"title": {
 						"key": "mission_pools.specs.pools.AMX_10_RC.missions.6.title",
-						"message": "Deal 12,000 damage from over 200m"
+						"message": "Deal 12,000 damage from over 200 m away"
 					},
 					"weightUpdatePolicy": "Keep"
 				},
@@ -497,7 +497,7 @@
 					],
 					"title": {
 						"key": "mission_pools.specs.pools.AMX_10_RC.missions.8.title",
-						"message": "Destroy 15 enemies from over 200m"
+						"message": "Destroy 15 enemies from over 200 m away"
 					},
 					"weightUpdatePolicy": "Keep"
 				},
@@ -1396,7 +1396,7 @@
 					],
 					"title": {
 						"key": "mission_pools.specs.pools.LEOPARD_2FK.missions.0.title",
-						"message": "Critically hit the ammo, fuel, and engine in a single battle 3 times"
+						"message": "Critically hit enemy ammo, fuel, and engine in a single battle 3 times"
 					},
 					"weightUpdatePolicy": "Keep"
 				},
@@ -1447,7 +1447,7 @@
 					],
 					"title": {
 						"key": "mission_pools.specs.pools.LEOPARD_2FK.missions.3.title",
-						"message": "Destroy 3 enemies from over 200m"
+						"message": "Destroy 3 enemies from over 200 m away"
 					},
 					"weightUpdatePolicy": "Keep"
 				},
@@ -1515,7 +1515,7 @@
 					],
 					"title": {
 						"key": "mission_pools.specs.pools.LEOPARD_2FK.missions.7.title",
-						"message": "Deal 15,000 damage from over 200m after switching to your initial Echo Proxy"
+						"message": "Deal 15,000 damage from over 200 m away after switching to your initial Echo Proxy"
 					},
 					"weightUpdatePolicy": "Keep"
 				},
@@ -1532,7 +1532,7 @@
 					],
 					"title": {
 						"key": "mission_pools.specs.pools.LEOPARD_2FK.missions.8.title",
-						"message": "Deal 15,000 damage from over 200m"
+						"message": "Deal 15,000 damage from over 200 m away"
 					},
 					"weightUpdatePolicy": "Keep"
 				},
@@ -1668,7 +1668,7 @@
 					],
 					"title": {
 						"key": "mission_pools.specs.pools.LEOPARD_2FK.missions.16.title",
-						"message": "Deal 20 critical hits from over 200m"
+						"message": "Deal 20 critical hits from over 200 m away"
 					},
 					"weightUpdatePolicy": "Keep"
 				},
@@ -1741,7 +1741,7 @@
 					],
 					"title": {
 						"key": "mission_pools.specs.pools.LEOPARD_2K14.missions.0.title",
-						"message": "Critically hit the ammo, fuel, and engine in a single battle while Signature Masking is active 3 times"
+						"message": "Critically hit enemy ammo, fuel, and engine in a single battle while Signature Masking is active 3 times"
 					},
 					"weightUpdatePolicy": "Keep"
 				},
@@ -2103,7 +2103,7 @@
 					],
 					"title": {
 						"key": "mission_pools.specs.pools.Leopard_1A6.missions.1.title",
-						"message": "Deal 8 critical hits from over 200m"
+						"message": "Deal 8 critical hits from over 200 m away"
 					},
 					"weightUpdatePolicy": "Keep"
 				},
@@ -2154,7 +2154,7 @@
 					],
 					"title": {
 						"key": "mission_pools.specs.pools.Leopard_1A6.missions.4.title",
-						"message": "Destroy 5 enemies from over 200m"
+						"message": "Destroy 5 enemies from over 200 m away"
 					},
 					"weightUpdatePolicy": "Keep"
 				},
@@ -2464,7 +2464,7 @@
 					},
 					"weightUpdatePolicy": "Keep"
 				},
-			  	{
+				{
 					"enabled": true,
 					"initialWeight": "Always",
 					"quest": "b-play-a-battle",
@@ -3222,7 +3222,7 @@
 					},
 					"weightUpdatePolicy": "Keep"
 				},
-			  	{
+				{
 					"enabled": true,
 					"initialWeight": "Always",
 					"quest": "b-play-a-battle",
@@ -3546,7 +3546,7 @@
 					],
 					"title": {
 						"key": "mission_pools.specs.pools.M3E1_Bradley.missions.17.title",
-						"message": "Deal 20,000 damage from over 200m"
+						"message": "Deal 20,000 damage from over 200 m away"
 					},
 					"weightUpdatePolicy": "Keep"
 				},
@@ -3563,7 +3563,7 @@
 					],
 					"title": {
 						"key": "mission_pools.specs.pools.M3E1_Bradley.missions.18.title",
-						"message": "Deal 50 critical hits from over 200m"
+						"message": "Deal 50 critical hits from over 200 m away"
 					},
 					"weightUpdatePolicy": "Keep"
 				},
@@ -3580,7 +3580,7 @@
 					],
 					"title": {
 						"key": "mission_pools.specs.pools.M3E1_Bradley.missions.19.title",
-						"message": "Destroy 3 enemies from over 200m"
+						"message": "Destroy 3 enemies from over 200 m away"
 					},
 					"weightUpdatePolicy": "Keep"
 				}
@@ -4083,7 +4083,7 @@
 					],
 					"title": {
 						"key": "mission_pools.specs.pools.M60_A3E2.missions.8.title",
-						"message": "Deal 5,000 damage from over 200m"
+						"message": "Deal 5,000 damage from over 200 m away"
 					},
 					"weightUpdatePolicy": "Keep"
 				},
@@ -5050,7 +5050,7 @@
 					],
 					"title": {
 						"key": "mission_pools.specs.pools.MARDER_1A3.missions.4.title",
-						"message": "Deal 15,000 damage from over 200m"
+						"message": "Deal 15,000 damage from over 200 m away"
 					},
 					"weightUpdatePolicy": "Keep"
 				},
@@ -5254,7 +5254,7 @@
 					],
 					"title": {
 						"key": "mission_pools.specs.pools.MARDER_1A3.missions.16.title",
-						"message": "Deal 7,500 critical damage from over 200m"
+						"message": "Deal 7,500 critical damage from over 200 m away"
 					},
 					"weightUpdatePolicy": "Keep"
 				},
@@ -5305,7 +5305,7 @@
 					],
 					"title": {
 						"key": "mission_pools.specs.pools.MARDER_1A3.missions.19.title",
-						"message": "Destroy 5 enemies from over 200m"
+						"message": "Destroy 5 enemies from over 200 m away"
 					},
 					"weightUpdatePolicy": "Keep"
 				}
@@ -6740,7 +6740,7 @@
 					},
 					"weightUpdatePolicy": "Keep"
 				},
-			  	{
+				{
 					"enabled": true,
 					"initialWeight": "Always",
 					"quest": "b-play-a-battle",
@@ -7104,7 +7104,7 @@
 				}
 			]
 		},
-	  	"LOSAT": {
+		"LOSAT": {
 			"enabled": true,
 			"missions": [
 				{
@@ -7154,7 +7154,7 @@
 					],
 					"title": {
 						"key": "mission_pools.specs.pools.Bradley_LOSAT.missions.2.title",
-						"message": "Hit 2 enemies or more with Scout Drone 5 times"
+						"message": "Hit 2 or more enemies with Scout Drone 5 times"
 					},
 					"weightUpdatePolicy": "Keep"
 				},
@@ -7188,7 +7188,7 @@
 					],
 					"title": {
 						"key": "mission_pools.specs.pools.Bradley_LOSAT.missions.4.title",
-						"message": "Hit an enemy with overpenetration 30 times"
+						"message": "Hit an enemy with Overpenetration 30 times"
 					},
 					"weightUpdatePolicy": "Keep"
 				},
@@ -7205,7 +7205,7 @@
 					],
 					"title": {
 						"key": "mission_pools.specs.pools.Bradley_LOSAT.missions.5.title",
-						"message": "Deal 10,000 damage with overpenetration"
+						"message": "Deal 10,000 damage with Overpenetration"
 					},
 					"weightUpdatePolicy": "Keep"
 				},
@@ -7222,7 +7222,7 @@
 					],
 					"title": {
 						"key": "mission_pools.specs.pools.Bradley_LOSAT.missions.6.title",
-						"message": "Hit 12 unique Identified enemies by Electro Vision"
+						"message": "Hit 12 unique enemies Traced by Electro Vision"
 					},
 					"weightUpdatePolicy": "Keep"
 				},
@@ -7239,7 +7239,7 @@
 					],
 					"title": {
 						"key": "mission_pools.specs.pools.Bradley_LOSAT.missions.7.title",
-						"message": "Destroy 3 Identified enemies by Electro Vision"
+						"message": "Destroy 3 enemies Traced by Electro Vision"
 					},
 					"weightUpdatePolicy": "Keep"
 				},
@@ -7375,7 +7375,7 @@
 					],
 					"title": {
 						"key": "mission_pools.specs.pools.Bradley_LOSAT.missions.15.title",
-						"message": "Critically hit the ammo, fuel, and engine in a single battle 15 times"
+						"message": "Critically hit enemy ammo, fuel, and engine in a single battle 15 times"
 					},
 					"weightUpdatePolicy": "Keep"
 				},
@@ -7533,7 +7533,7 @@
 					],
 					"title": {
 						"key": "mission_pools.specs.pools.M1_Railgun.missions.4.title",
-						"message": "Destroy 25 enemies with overpenetration"
+						"message": "Destroy 25 enemies with Overpenetration"
 					},
 					"weightUpdatePolicy": "Keep"
 				},
@@ -7550,7 +7550,7 @@
 					],
 					"title": {
 						"key": "mission_pools.specs.pools.M1_Railgun.missions.5.title",
-						"message": "Deal 15 critical hits with overpenetration"
+						"message": "Deal 15 critical hits with Overpenetration"
 					},
 					"weightUpdatePolicy": "Keep"
 				},
@@ -7567,7 +7567,7 @@
 					],
 					"title": {
 						"key": "mission_pools.specs.pools.M1_Railgun.missions.6.title",
-						"message": "Deal 15,000 damage to Identified enemies by Electro Vision"
+						"message": "Deal 15,000 damage to enemies Traced by Electro Vision"
 					},
 					"weightUpdatePolicy": "Keep"
 				},
@@ -7737,7 +7737,7 @@
 					],
 					"title": {
 						"key": "mission_pools.specs.pools.M1_Railgun.missions.16.title",
-						"message": "Critically hit the ammo, fuel, and engine in a single battle 5 times"
+						"message": "Critically hit enemy ammo, fuel, and engine in a single battle 5 times"
 					},
 					"weightUpdatePolicy": "Keep"
 				},
