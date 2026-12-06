@@ -1,163 +1,367 @@
 {
 	"playModes": [
 		{
-			"bgImg": "/ui/assets/meta/mode_selector/bg/quick_match_bg.png",
+			"backgroundImage": "/ui/assets/meta/mode_selector/bg/quick_match_bg.png",
 			"description": {
-				"key": "play_modes.specs.playModes.0.description",
+				"key": "play_modes.specs.playModes.quick_match.description",
 				"message": "Find the best match for your level against real players"
 			},
-			"icon": "/ui/assets/play_button/quick_match.png",
+			"icons": {
+				"base": "/ui/assets/play_button/quick_match.png",
+				"colorized": "",
+				"colorizedAccent": ""
+			},
 			"isCrossplayAvailable": true,
 			"isMatchmakerMode": true,
 			"isPlatoonAvailable": true,
+			"lowPerfWarning": false,
 			"playMode": "Quick Match",
+			"priority": 140,
 			"subtitle": {
-				"key": "play_modes.specs.playModes.0.subtitle",
+				"key": "play_modes.specs.playModes.quick_match.subtitle",
 				"message": "Core game mode"
 			},
 			"title": {
-				"key": "play_modes.specs.playModes.0.title",
+				"key": "play_modes.specs.playModes.quick_match.title",
 				"message": "Quick Match"
 			}
 		},
 		{
-			"bgImg": "/ui/assets/meta/mode_selector/bg/plant_and_defuse_bg.png",
+			"backgroundImage": "/ui/assets/meta/mode_selector/bg/plant_and_defuse_bg.png",
 			"description": {
-				"key": "play_modes.specs.playModes.1.description",
-				"message": "5v5 tactical bomb showdown"
+				"key": "play_modes.specs.playModes.plant_and_defuse.description",
+				"message": "Plant/Defuse is a round-based, *asymmetric 3v3* objective mode.#br#*Attackers*: Plant the bomb and protect it until it detonates, or eliminate all Defenders.#br#*Defenders*: Stop the plant, defuse the bomb, or eliminate all Attackers before they can plant.#br#*Rounds have no respawns*, so pick your fights carefully. One wrong move could cost your team dearly."
 			},
-			"icon": "/ui/assets/play_button/plant_defuse.png",
+			"icons": {
+				"base": "/ui/assets/play_button/plant_defuse.png",
+				"colorized": "",
+				"colorizedAccent": ""
+			},
 			"isCrossplayAvailable": true,
 			"isMatchmakerMode": true,
 			"isPlatoonAvailable": true,
+			"lowPerfWarning": false,
 			"playMode": "Plant And Defuse",
+			"priority": 130,
 			"subtitle": {
-				"key": "play_modes.specs.playModes.1.subtitle",
+				"key": "play_modes.specs.playModes.plant_and_defuse.subtitle",
 				"message": "Experimental game mode"
 			},
 			"title": {
-				"key": "play_modes.specs.playModes.1.title",
+				"key": "play_modes.specs.playModes.plant_and_defuse.title",
 				"message": "PLANT/DEFUSE"
 			}
 		},
 		{
-			"bgImg": "/ui/assets/meta/mode_selector/bg/20v20_conquest_bg.png",
+			"backgroundImage": "/ui/assets/meta/mode_selector/bg/20v20_conquest_bg.png",
 			"description": {
-				"key": "play_modes.specs.playModes.2.description",
-				"message": "Large-scale 20v20 Conquest with unlimited respawns"
+				"key": "play_modes.specs.playModes.twenty_versus_twenty.description",
+				"message": "Fight for supremacy in massive 20v20 battles"
 			},
-			"icon": "/ui/assets/play_button/20v20_conquest.png",
+			"icons": {
+				"base": "/ui/assets/play_button/20v20_conquest.png",
+				"colorized": "",
+				"colorizedAccent": ""
+			},
 			"isCrossplayAvailable": true,
 			"isMatchmakerMode": true,
 			"isPlatoonAvailable": true,
+			"lowPerfWarning": true,
 			"playMode": "Twenty Versus Twenty",
+			"priority": 120,
 			"subtitle": {
-				"key": "play_modes.specs.playModes.2.subtitle",
+				"key": "play_modes.specs.playModes.twenty_versus_twenty.subtitle",
 				"message": "Core game mode"
 			},
 			"title": {
-				"key": "play_modes.specs.playModes.2.title",
-				"message": "20 vs 20"
+				"key": "play_modes.specs.playModes.twenty_versus_twenty.title",
+				"message": "20v20 Conquest"
 			}
 		},
 		{
-			"bgImg": "/ui/assets/meta/mode_selector/bg/ftue_bg.png",
+			"backgroundImage": "/ui/assets/meta/mode_selector/bg/ftue_bg.png",
 			"description": {
-				"key": "play_modes.specs.playModes.3.description",
+				"key": "play_modes.specs.playModes.bootcamp_operation.description",
 				"message": "Your introduction to the world of HEAT"
 			},
-			"icon": "/ui/assets/play_button/ftue.png",
+			"icons": {
+				"base": "/ui/assets/play_button/ftue.png",
+				"colorized": "",
+				"colorizedAccent": ""
+			},
 			"isCrossplayAvailable": false,
 			"isMatchmakerMode": false,
 			"isPlatoonAvailable": false,
+			"lowPerfWarning": false,
 			"playMode": "Bootcamp Operation",
+			"priority": 110,
 			"subtitle": {
-				"key": "play_modes.specs.playModes.3.subtitle",
+				"key": "play_modes.specs.playModes.bootcamp_operation.subtitle",
 				"message": "Tutorial mission"
 			},
 			"title": {
-				"key": "play_modes.specs.playModes.3.title",
+				"key": "play_modes.specs.playModes.bootcamp_operation.title",
 				"message": "Operation Phoenix"
 			}
 		},
 		{
-			"bgImg": "/ui/assets/meta/mode_selector/bg/versus_ai_bg.png",
+			"backgroundImage": "/ui/assets/meta/mode_selector/bg/versus_ai_bg.png",
 			"description": {
-				"key": "play_modes.specs.playModes.4.description",
+				"key": "play_modes.specs.playModes.versus_ai.description",
 				"message": "Join forces with real players against a team of AI opponents"
 			},
-			"icon": "/ui/assets/play_button/versus_ai.png",
+			"icons": {
+				"base": "/ui/assets/play_button/versus_ai.png",
+				"colorized": "",
+				"colorizedAccent": ""
+			},
 			"isCrossplayAvailable": true,
 			"isMatchmakerMode": true,
 			"isPlatoonAvailable": true,
+			"lowPerfWarning": false,
 			"playMode": "Versus AI",
+			"priority": 100,
 			"subtitle": {
-				"key": "play_modes.specs.playModes.4.subtitle",
+				"key": "play_modes.specs.playModes.versus_ai.subtitle",
 				"message": "Core game mode"
 			},
 			"title": {
-				"key": "play_modes.specs.playModes.4.title",
+				"key": "play_modes.specs.playModes.versus_ai.title",
 				"message": "Versus AI"
 			}
 		},
 		{
-			"bgImg": "/ui/assets/meta/mode_selector/bg/custom_game_bg.png",
+			"backgroundImage": "/ui/assets/meta/mode_selector/bg/custom_game_bg.png",
 			"description": {
-				"key": "play_modes.specs.playModes.5.description",
+				"key": "play_modes.specs.playModes.custom_game.description",
 				"message": "Practice battle"
 			},
-			"icon": "/ui/assets/play_button/custom_game.png",
+			"icons": {
+				"base": "/ui/assets/play_button/custom_game.png",
+				"colorized": "",
+				"colorizedAccent": ""
+			},
 			"isCrossplayAvailable": true,
 			"isMatchmakerMode": false,
 			"isPlatoonAvailable": false,
+			"lowPerfWarning": false,
 			"playMode": "Custom Game",
+			"priority": 90,
 			"subtitle": {
-				"key": "play_modes.specs.playModes.5.subtitle",
+				"key": "play_modes.specs.playModes.custom_game.subtitle",
 				"message": "Core game mode"
 			},
 			"title": {
-				"key": "play_modes.specs.playModes.5.title",
+				"key": "play_modes.specs.playModes.custom_game.title",
 				"message": "Custom Game"
 			}
 		},
 		{
-			"bgImg": "/ui/assets/meta/mode_selector/bg/tournament_bg.png",
+			"backgroundImage": "/ui/assets/meta/mode_selector/bg/tournament_bg.png",
 			"description": {
-				"key": "play_modes.specs.playModes.6.description",
+				"key": "play_modes.specs.playModes.tournament.description",
 				"message": "Climb the ranks with winning streaks, or lose them for repeated defeats"
 			},
-			"icon": "/ui/assets/play_button/tournament.png",
+			"icons": {
+				"base": "/ui/assets/play_button/tournament.png",
+				"colorized": "",
+				"colorizedAccent": ""
+			},
 			"isCrossplayAvailable": true,
 			"isMatchmakerMode": false,
 			"isPlatoonAvailable": false,
+			"lowPerfWarning": false,
 			"playMode": "Tournament",
+			"priority": 80,
 			"subtitle": {
-				"key": "play_modes.specs.playModes.6.subtitle",
+				"key": "play_modes.specs.playModes.tournament.subtitle",
 				"message": "Competitive game mode"
 			},
 			"title": {
-				"key": "play_modes.specs.playModes.6.title",
+				"key": "play_modes.specs.playModes.tournament.title",
 				"message": "Ranked"
 			}
 		},
 		{
-			"bgImg": "/ui/assets/meta/mode_selector/bg/firing_range_bg.png",
+			"backgroundImage": "/ui/assets/meta/mode_selector/bg/firing_range_bg.png",
 			"description": {
-				"key": "play_modes.specs.playModes.7.description",
+				"key": "play_modes.specs.playModes.firing_range.description",
 				"message": "Test your vehicles in a controlled environment"
 			},
-			"icon": "/ui/assets/play_button/training.png",
+			"icons": {
+				"base": "/ui/assets/play_button/training.png",
+				"colorized": "",
+				"colorizedAccent": ""
+			},
 			"isCrossplayAvailable": false,
 			"isMatchmakerMode": false,
 			"isPlatoonAvailable": false,
+			"lowPerfWarning": false,
 			"playMode": "Firing Range",
+			"priority": 70,
 			"subtitle": {
-				"key": "play_modes.specs.playModes.7.subtitle",
+				"key": "play_modes.specs.playModes.firing_range.subtitle",
 				"message": "Training mode"
 			},
 			"title": {
-				"key": "play_modes.specs.playModes.7.title",
+				"key": "play_modes.specs.playModes.firing_range.title",
 				"message": "Firing Range"
+			}
+		},
+		{
+			"backgroundImage": "/ui/assets/meta/mode_selector/bg/conquest_bg.png",
+			"description": {
+				"key": "play_modes.specs.playModes.conquest.description",
+				"message": "10v10 team-based mode. Unlimited respawns. Capture and hold the bases across the map to earn points for your team. Take bases from the enemy to stop their score. First team to 2,000 points wins. Lasts 15 minutes."
+			},
+			"icons": {
+				"base": "/ui/assets/play_button/conquest.png",
+				"colorized": "",
+				"colorizedAccent": ""
+			},
+			"isCrossplayAvailable": false,
+			"isMatchmakerMode": true,
+			"isPlatoonAvailable": true,
+			"lowPerfWarning": false,
+			"playMode": "Conquest",
+			"priority": 50,
+			"subtitle": {
+				"key": "",
+				"message": ""
+			},
+			"title": {
+				"key": "play_modes.specs.playModes.conquest.title",
+				"message": "Conquest"
+			}
+		},
+		{
+			"backgroundImage": "/ui/assets/meta/mode_selector/bg/hardpoint_bg.png",
+			"description": {
+				"key": "play_modes.specs.playModes.hardpoint.description",
+				"message": "5v5 team-based mode. Unlimited respawns. One base is active at a time: capture it and hold it against the enemy to earn points. When it deactivates, a new base appears. First team to 2,000 points wins. Lasts 15 minutes."
+			},
+			"icons": {
+				"base": "/ui/assets/play_button/hard_points.png",
+				"colorized": "",
+				"colorizedAccent": ""
+			},
+			"isCrossplayAvailable": false,
+			"isMatchmakerMode": true,
+			"isPlatoonAvailable": true,
+			"lowPerfWarning": false,
+			"playMode": "Hardpoint",
+			"priority": 40,
+			"subtitle": {
+				"key": "",
+				"message": ""
+			},
+			"title": {
+				"key": "play_modes.specs.playModes.hardpoint.title",
+				"message": "Hardpoint"
+			}
+		},
+		{
+			"backgroundImage": "/ui/assets/meta/mode_selector/bg/kill_confirmed_bg.png",
+			"description": {
+				"key": "play_modes.specs.playModes.kill_confirm.description",
+				"message": "5v5 team-based mode. Unlimited respawns. Eliminate enemies and collect their Tokens to score points, and collect your allies’ Tokens to deny the enemy points. First team to 25 Tokens wins. Lasts 15 minutes. \nAcross the map, you will find power-ups that restore your HP, boost your speed, and charge your Ultimate."
+			},
+			"icons": {
+				"base": "/ui/assets/play_button/kill_confirm.png",
+				"colorized": "",
+				"colorizedAccent": ""
+			},
+			"isCrossplayAvailable": false,
+			"isMatchmakerMode": true,
+			"isPlatoonAvailable": true,
+			"lowPerfWarning": false,
+			"playMode": "Kill Confirm",
+			"priority": 30,
+			"subtitle": {
+				"key": "",
+				"message": ""
+			},
+			"title": {
+				"key": "play_modes.specs.playModes.kill_confirm.title",
+				"message": "Kill Confirmed"
+			}
+		},
+		{
+			"backgroundImage": "/ui/assets/meta/mode_selector/bg/control_bg.png",
+			"description": {
+				"key": "play_modes.specs.playModes.control.description",
+				"message": "5v5 team-based mode. Unlimited respawns. Stand inside the control zone to capture it and keep the enemy out. Capture the zone to win the round. Win 2 of 3 rounds to win the battle."
+			},
+			"icons": {
+				"base": "/ui/assets/play_button/control.png",
+				"colorized": "",
+				"colorizedAccent": ""
+			},
+			"isCrossplayAvailable": false,
+			"isMatchmakerMode": true,
+			"isPlatoonAvailable": true,
+			"lowPerfWarning": false,
+			"playMode": "Control",
+			"priority": 20,
+			"subtitle": {
+				"key": "",
+				"message": ""
+			},
+			"title": {
+				"key": "play_modes.specs.playModes.control.title",
+				"message": "Control"
+			}
+		},
+		{
+			"backgroundImage": "/ui/assets/meta/mode_selector/bg/data_breach_bg.png",
+			"description": {
+				"key": "play_modes.specs.playModes.data_breach.description",
+				"message": "Work with your team to stop a critical data breach by destroying an enemy antenna. Before you can strike the antenna, you must find and destroy the railgun turrets protecting it. The first team to destroy the enemy antenna wins the battle."
+			},
+			"icons": {
+				"base": "/ui/assets/play_button/data_breach.png",
+				"colorized": "",
+				"colorizedAccent": ""
+			},
+			"isCrossplayAvailable": false,
+			"isMatchmakerMode": true,
+			"isPlatoonAvailable": true,
+			"lowPerfWarning": false,
+			"playMode": "Data Breach",
+			"priority": 10,
+			"subtitle": {
+				"key": "",
+				"message": ""
+			},
+			"title": {
+				"key": "play_modes.specs.playModes.data_breach.title",
+				"message": "Data Breach"
+			}
+		},
+		{
+			"backgroundImage": "/ui/assets/meta/mode_selector/bg/generic_event_bg.png",
+			"description": {
+				"key": "play_modes.specs.playModes.generic_event.description",
+				"message": "Weekend event is live: check the News tab for full details."
+			},
+			"icons": {
+				"base": "/ui/assets/play_button/generic_event.png",
+				"colorized": "",
+				"colorizedAccent": ""
+			},
+			"isCrossplayAvailable": false,
+			"isMatchmakerMode": true,
+			"isPlatoonAvailable": true,
+			"lowPerfWarning": false,
+			"playMode": "Generic Event",
+			"priority": 60,
+			"subtitle": {
+				"key": "",
+				"message": ""
+			},
+			"title": {
+				"key": "play_modes.specs.playModes.generic_event.title",
+				"message": "Weekend Event"
 			}
 		}
 	]
