@@ -3,7 +3,7 @@
     {
       "name": "Iron Curtain",
       "description": "Deploys a drone swarm that boosts allies' shields and repair rate and grants immunity to status effects.",
-      "icon": "https://cdn7.heatlabs.net/tanks/m60a3e2/abilities/iron_curtain.webp",
+      "icon": "https://cdn7.heatlabs.net/abilities/iron_curtain.webp",
       "video": "https://cdn5.heatlabs.net/placeholder/videocomingsoon.webm"
     }
   ],
@@ -11,7 +11,7 @@
     {
       "name": "Feedback Loop",
       "description": "Damaging Gambit Jams the attacker. Closer hits Jam harder.",
-      "icon": "https://cdn7.heatlabs.net/tanks/m60a3e2/abilities/feedback_loop.webp",
+      "icon": "https://cdn7.heatlabs.net/traits/feedback_loop.webp",
       "video": "https://cdn5.heatlabs.net/placeholder/videocomingsoon.webm"
     }
   ],
@@ -35,14 +35,14 @@
     {
       "name": "Blast Projectors",
       "description": "Concussion charges beneath the appliqué armor produce a high-pressure blast wave around the vehicle, severely damaging nearby enemies but destroying the vehicle's own armor in the process. The explosion can be charged longer for more damage, but overcharging will cause additional damage to the vehicle and tracks.",
-      "icon": "https://cdn7.heatlabs.net/tanks/m60a3e2/abilities/blast_projectors.webp",
-      "video": "https://cdn5.heatlabs.net/placeholder/videocomingsoon.webm"
+      "icon": "https://cdn7.heatlabs.net/abilities/blast_projectors.webp",
+      "video": "https://cdn7.heatlabs.net/abilities/blast_projectors.webm"
     },
     {
       "name": "Energized Plating",
       "description": "Boost the electric current to internal systems to massively improve armor plating effectiveness and track protection.",
-      "icon": "https://cdn7.heatlabs.net/tanks/m60a3e2/abilities/energized_plating.webp",
-      "video": "https://cdn5.heatlabs.net/placeholder/videocomingsoon.webm"
+      "icon": "https://cdn7.heatlabs.net/abilities/energized_plating.webp",
+      "video": "https://cdn7.heatlabs.net/abilities/energized_plating.webm"
     }
   ]
 }

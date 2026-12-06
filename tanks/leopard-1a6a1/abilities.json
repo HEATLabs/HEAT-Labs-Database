@@ -3,7 +3,7 @@
     {
       "name": "Hunting Time",
       "description": "Launches a TV missile that destroys marked lower-HP enemies and Traces others. Each destruction recharges the Ultimate for a short time.",
-      "icon": "https://cdn7.heatlabs.net/tanks/leopard-1a6a1/abilities/hunting_time.webp",
+      "icon": "https://cdn7.heatlabs.net/abilities/hunting_time.webp",
       "video": "https://cdn5.heatlabs.net/placeholder/videocomingsoon.webm"
     }
   ],
@@ -11,7 +11,7 @@
     {
       "name": "Hunter's Eye",
       "description": "Aiming at an enemy for a short time reveals their critical zones.",
-      "icon": "https://cdn7.heatlabs.net/tanks/leopard-1a6a1/abilities/hunters_eye.webp",
+      "icon": "https://cdn7.heatlabs.net/traits/hunters_eye.webp",
       "video": "https://cdn5.heatlabs.net/placeholder/videocomingsoon.webm"
     }
   ],
@@ -35,14 +35,14 @@
     {
       "name": "Decoy",
       "description": " Deploys a decoy identical to the tank; if destroyed, it Traces the enemy who destroyed it.",
-      "icon": "https://cdn7.heatlabs.net/tanks/leopard-1a6a1/abilities/decoy.webp",
-      "video": "https://cdn7.heatlabs.net/tanks/leopard-1a6a1/abilities/decoy.webm"
+      "icon": "https://cdn7.heatlabs.net/abilities/decoy.webp",
+      "video": "https://cdn7.heatlabs.net/abilities/decoy.webm"
     },
     {
       "name": "Trapping Shot",
       "description": "The next shot Immobilizes the target, then triggers a chain of small explosions around them.",
-      "icon": "https://cdn7.heatlabs.net/tanks/leopard-1a6a1/abilities/trapping_shot.webp",
-      "video": "https://cdn7.heatlabs.net/tanks/leopard-1a6a1/abilities/trapping_shot.webm"
+      "icon": "https://cdn7.heatlabs.net/abilities/trapping_shot.webp",
+      "video": "https://cdn7.heatlabs.net/abilities/trapping_shot.webm"
     }
   ]
 }

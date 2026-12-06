@@ -3,7 +3,7 @@
     {
       "name": " Lights Out",
       "description": "Deploys an EMP bomb via drone. Pulses Slow enemies before the final detonation Jams and damages them.",
-      "icon": "https://cdn7.heatlabs.net/tanks/hstv-l/abilities/lights_out.webp",
+      "icon": "https://cdn7.heatlabs.net/abilities/lights_out.webp",
       "video": "https://cdn5.heatlabs.net/placeholder/videocomingsoon.webm"
     }
   ],
@@ -11,7 +11,7 @@
     {
       "name": "Daredevil",
       "description": "Reloads faster while boosting, charges Boost Energy while drifting, and takes less fall damage.",
-      "icon": "https://cdn7.heatlabs.net/tanks/hstv-l/abilities/daredevil.webp",
+      "icon": "https://cdn7.heatlabs.net/traits/daredevil.webp",
       "video": "https://cdn5.heatlabs.net/placeholder/videocomingsoon.webm"
     }
   ],
@@ -35,14 +35,14 @@
     {
       "name": "Recon Probe",
       "description": "Launches up to 3 probes to detect enemies and mark them as Traced for allies.",
-      "icon": "https://cdn7.heatlabs.net/tanks/hstv-l/abilities/recon_probe.webp",
-      "video": "https://cdn7.heatlabs.net/tanks/hstv-l/abilities/recon_probe.webm"
+      "icon": "https://cdn7.heatlabs.net/abilities/recon_probe.webp",
+      "video": "https://cdn7.heatlabs.net/abilities/recon_probe.webm"
     },
     {
       "name": "MK19 Auto Turret",
       "description": "Automatic turret that fires HE bursts at enemies in view, helping with escape or pressure.",
-      "icon": "https://cdn7.heatlabs.net/tanks/hstv-l/abilities/auto_turret.webp",
-      "video": "https://cdn7.heatlabs.net/tanks/hstv-l/abilities/auto_turret.webm"
+      "icon": "https://cdn7.heatlabs.net/abilities/auto_turret.webp",
+      "video": "https://cdn7.heatlabs.net/abilities/auto_turret.webm"
     }
   ]
 }

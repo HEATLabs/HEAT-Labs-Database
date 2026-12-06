@@ -3,7 +3,7 @@
     {
       "name": "Echo Proxy",
       "description": "Deploy a proxy of your tank with identical parameters and modules, and switch between the two to throw enemies off scent.",
-      "icon": "https://cdn7.heatlabs.net/tanks/leopard-2k-st/abilities/echo_proxy.webp",
+      "icon": "https://cdn7.heatlabs.net/abilities/echo_proxy.webp",
       "video": "https://cdn5.heatlabs.net/placeholder/videocomingsoon.webm"
     }
   ],
@@ -11,7 +11,7 @@
     {
       "name": "Signature Masking",
       "description": "Exceeding an Energy threshold recodes the vehicle's electronic signature, hiding it from enemy HUDs until you fire.",
-      "icon": "https://cdn7.heatlabs.net/tanks/leopard-2k-st/abilities/trait_signature_masking.webp",
+      "icon": "https://cdn7.heatlabs.net/traits/signature_masking.webp",
       "video": "https://cdn5.heatlabs.net/placeholder/videocomingsoon.webm"
     }
   ],
@@ -27,7 +27,7 @@
     {
       "name": "Autoloader",
       "description": "Allows firing several shots within a short time interval, after that, takes some time to reload empty drum.",
-      "icon": "https://cdn7.heatlabs.net/tanks/firing-modes/autoloader.webp",
+      "icon": "https://cdn7.heatlabs.net/firing-modes/autoloader.webp",
       "video": "https://cdn5.heatlabs.net/placeholder/videocomingsoon.webm"
     }
   ],
@@ -35,14 +35,14 @@
     {
       "name": "EMP Trap",
       "description": "Place an EMP mine that detonates on contact with an enemy, damaging and slowing them before emitting pulses that further damage and slow enemies in range.",
-      "icon": "https://cdn7.heatlabs.net/tanks/leopard-2k-st/abilities/emp_trap.webp",
-      "video": "https://cdn5.heatlabs.net/placeholder/videocomingsoon.webm"
+      "icon": "https://cdn7.heatlabs.net/abilities/emp_trap.webp",
+      "video": "https://cdn7.heatlabs.net/abilities/emp_trap.webm"
     },
     {
       "name": "Active Camo",
       "description": "Enter a near invisible state, evading enemy spotting and targeting until you fire or use EMP Trap. Movement or proximity to enemies reduced your concealment.",
-      "icon": "https://cdn7.heatlabs.net/tanks/leopard-2k-st/abilities/active_camo.webp",
-      "video": "https://cdn5.heatlabs.net/placeholder/videocomingsoon.webm"
+      "icon": "https://cdn7.heatlabs.net/abilities/active_camo.webp",
+      "video": "https://cdn7.heatlabs.net/abilities/active_camo.webm"
     }
   ]
 }

@@ -3,7 +3,7 @@
     {
       "name": "Rampage",
       "description": "Brings on a destructive rage, firing faster and surviving any hit with at least 1 HP.",
-      "icon": "https://cdn7.heatlabs.net/tanks/t-62av/abilities/rampage.webp",
+      "icon": "https://cdn7.heatlabs.net/abilities/rampage.webp",
       "video": "https://cdn5.heatlabs.net/placeholder/videocomingsoon.webm"
     }
   ],
@@ -11,7 +11,7 @@
     {
       "name": "Scavenger",
       "description": "Destroying enemy vehicles makes them drop Scrap Tokens, which can be picked up for temporary HP.",
-      "icon": "https://cdn7.heatlabs.net/tanks/t-62av/abilities/scavenger.webp",
+      "icon": "https://cdn7.heatlabs.net/traits/scavenger.webp",
       "video": "https://cdn5.heatlabs.net/placeholder/videocomingsoon.webm"
     }
   ],
@@ -27,7 +27,7 @@
     {
       "name": "Autoloader",
       "description": "Loads a magazine which can rapidly fire, followed by a longer reload. Most effective at close range.",
-      "icon": "https://cdn7.heatlabs.net/firing-modes/autoloader_3_shot.webp",
+      "icon": "https://cdn7.heatlabs.net/firing-modes/autoloader.webp",
       "video": "https://cdn5.heatlabs.net/placeholder/videocomingsoon.webm"
     }
   ],
@@ -35,14 +35,14 @@
     {
       "name": "Pyro-Trail",
       "description": " Forces the vehicle forward at high speed, leaving a burning trail that ignites enemies and terrain.",
-      "icon": "https://cdn7.heatlabs.net/tanks/t-62av/abilities/pyro_trail.webp",
-      "video": "https://cdn7.heatlabs.net/tanks/t-62av/abilities/pyro_trail.webm"
+      "icon": "https://cdn7.heatlabs.net/abilities/pyro_trail.webp",
+      "video": "https://cdn7.heatlabs.net/abilities/pyro_trail.webm"
     },
     {
       "name": "Rocket Barrage",
       "description": "Unleashes a salvo of high-explosive rockets that damage and Slow enemies.",
-      "icon": "https://cdn7.heatlabs.net/tanks/t-62av/abilities/rocket_barrage.webp",
-      "video": "https://cdn7.heatlabs.net/tanks/t-62av/abilities/rocket_barrage.webm"
+      "icon": "https://cdn7.heatlabs.net/abilities/rocket_barrage.webp",
+      "video": "https://cdn7.heatlabs.net/abilities/rocket_barrage.webm"
     }
   ]
 }

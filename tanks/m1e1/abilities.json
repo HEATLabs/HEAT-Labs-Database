@@ -11,7 +11,7 @@
     {
       "name": "Stubborn",
       "description": "Provides damage mitigation and grants stackable extra protection while holding or contesting objectives.",
-      "icon": "https://cdn7.heatlabs.net/tanks/m1e1/abilities/stubborn.webp",
+      "icon": "https://cdn7.heatlabs.net/traits/stubborn.webp",
       "video": "https://cdn5.heatlabs.net/placeholder/videocomingsoon.webm"
     }
   ],
@@ -35,14 +35,14 @@
     {
       "name": "Active Protection System",
       "description": "Intercepts shells passing through a collider attached to the vehicle.",
-      "icon": "https://cdn7.heatlabs.net/tanks/m1e1/abilities/active_protection_system.webp",
-      "video": "https://cdn7.heatlabs.net/tanks/m1e1/abilities/active_protection_system.webm"
+      "icon": "https://cdn7.heatlabs.net/abilities/active_protection_system.webp",
+      "video": "https://cdn7.heatlabs.net/abilities/active_protection_system.webm"
     },
     {
       "name": "Vulcan Auto Turret",
       "description": "Activates an automatic turret that prioritizes threatening and vulnerable targets.",
-      "icon": "https://cdn7.heatlabs.net/tanks/m1e1/abilities/vulcan_auto_turret.webp",
-      "video": "https://cdn7.heatlabs.net/tanks/m1e1/abilities/vulcan_auto_turret.webm"
+      "icon": "https://cdn7.heatlabs.net/abilities/vulcan_auto_turret.webp",
+      "video": "https://cdn7.heatlabs.net/abilities/vulcan_auto_turret.webm"
     }
   ]
 }

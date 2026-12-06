@@ -3,7 +3,7 @@
     {
       "name": "Iron Curtain",
       "description": "Deploys a drone swarm that boosts allies' shields and repair rate and grants immunity to status effects.",
-      "icon": "https://cdn7.heatlabs.net/tanks/t-72sh/abilities/iron_curtain.webp",
+      "icon": "https://cdn7.heatlabs.net/abilities/iron_curtain.webp",
       "video": "https://cdn5.heatlabs.net/placeholder/videocomingsoon.webm"
     }
   ],
@@ -11,7 +11,7 @@
     {
       "name": "Feedback Loop",
       "description": "Damaging Gambit Jams the attacker. Closer hits Jam harder.",
-      "icon": "https://cdn7.heatlabs.net/tanks/t-72sh/abilities/feedback_loop.webp",
+      "icon": "https://cdn7.heatlabs.net/traits/feedback_loop.webp",
       "video": "https://cdn5.heatlabs.net/placeholder/videocomingsoon.webm"
     }
   ],
@@ -27,7 +27,7 @@
     {
       "name": "Autoloader",
       "description": "Loads a magazine which can rapidly fire, followed by a longer reload. Most effective at close range.",
-      "icon": "https://cdn7.heatlabs.net/firing-modes/autoloader_3_shot.webp",
+      "icon": "https://cdn7.heatlabs.net/firing-modes/autoloader.webp",
       "video": "https://cdn5.heatlabs.net/placeholder/videocomingsoon.webm"
     }
   ],
@@ -35,14 +35,14 @@
     {
       "name": "Disruption Field Generators",
       "description": "A magnetic field strong enough to distort longer EM wavelengths. Laser rangefinders return erroneous data to targeting computers, diminishing the effectiveness of many weapon systems.",
-      "icon": "https://cdn7.heatlabs.net/tanks/t-72sh/abilities/disruption_field.webp",
-      "video": "https://cdn5.heatlabs.net/placeholder/videocomingsoon.webm"
+      "icon": "https://cdn7.heatlabs.net/abilities/disruption_field_generator.webp",
+      "video": "https://cdn7.heatlabs.net/abilities/disruption_field_generator.webm"
     },
     {
       "name": "Tesla Disk",
       "description": "Gambit deploys levitating Tesla Discs from his turret-mounted disc sling. These gadgets float on the battlefield and generate damaging energy pulses at regular intervals.",
-      "icon": "https://cdn7.heatlabs.net/tanks/t-72sh/abilities/tesla_discs.webp",
-      "video": "https://cdn5.heatlabs.net/placeholder/videocomingsoon.webm"
+      "icon": "https://cdn7.heatlabs.net/abilities/tesla_discs.webp",
+      "video": "https://cdn7.heatlabs.net/abilities/tesla_discs.webm"
     }
   ]
 }
