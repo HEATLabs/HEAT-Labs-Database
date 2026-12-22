@@ -3,13 +3,13 @@
         "FIREPOWER": {
             "MAIN SHELL TYPE": "APHE",
             "SECONDARY SHELL TYPE": "N/A",
-            "MAIN SHELL PENETRATION": 277.29,
+            "MAIN SHELL PENETRATION": 313.5,
             "SECONDARY SHELL PENETRATION": "0",
-            "MAIN SHELL VELOCITY": 1333.33,
+            "MAIN SHELL VELOCITY": 1018.52,
             "SECONDARY SHELL VELOCITY": "0",
-            "MAIN SHELL DAMAGE": 194.98,
+            "MAIN SHELL DAMAGE": 205,
             "SECONDARY SHELL DAMAGE": "0",
-            "MAIN SHELL EXPLOSION RADIUS": 49.78,
+            "MAIN SHELL EXPLOSION RADIUS": 1.85,
             "SECONDARY SHELL EXPLOSION RADIUS": "0",
             "AIMING SPEED": 0.35,
             "RELOAD TIME": 10,
@@ -25,18 +25,18 @@
             "FALLOFF DISTANCE": 144,
             "FUEL CRIT MODIFIER": 1.15,
             "INTERNAL MODULE HIT": 1,
-            "RAMMING DAMAGE MULTIPLIER": 1,
+            "RAMMING DAMAGE MULTIPLIER": 0.8,
             "MAGAZINE COUNT": 4,
-            "MAGAZINE SHELL COUNT": 1,
-            "SHELL LOADING TIME BETWEEN SHOTS": 10,
-            "TIME BETWEEN SHOTS": 10
+            "MAGAZINE SHELL COUNT": 2,
+            "SHELL LOADING TIME BETWEEN SHOTS": 1.5,
+            "TIME BETWEEN SHOTS": 0.3
         },
         "MOBILITY": {
-            "FORWARD SPEED": 57.6,
+            "FORWARD SPEED": 50.4,
             "REVERSE SPEED": 14.4,
-            "HULL TRAVERSE": 42.97,
-            "TURRET TRAVERSE SPEED": 52,
-            "ENGINE POWER": 50,
+            "HULL TRAVERSE": 25.78,
+            "TURRET TRAVERSE SPEED": 38,
+            "ENGINE POWER": 45,
             "HANDBRAKE FORCE": 17.5,
             "VEHICLE LATERAL FRICTION": 1,
             "BOOST MODE ENERGY COST": 10,
@@ -45,15 +45,15 @@
             "BOOST MODE REGENERATION RATE": 3.5
         },
         "SURVIVABILITY": {
-            "HIT POINTS": 2700,
+            "HIT POINTS": 3550,
             "TRACK HP": 600,
             "TRACK REPAIR TIME": 4,
             "ENGINE HP": 200,
-            "FRONTAL HULL ARMOR": "115-145",
-            "TURRET FRONTAL ARMOR": "185-215",
+            "FRONTAL HULL ARMOR": "115-203",
+            "TURRET FRONTAL ARMOR": "185-280",
             "SIDE TURRET ARMOUR": 185,
             "TURRET RING ARMOR": 125,
-            "HULL SIDE ARMOR": "10-101",
+            "HULL SIDE ARMOR": "126",
             "FIRE RESISTANCE": 1,
             "INCOMING DAMAGE MITIGATED BY ERA": 450,
             "RADIATION RESISTANCE": 1,
@@ -75,7 +75,7 @@
             "SPOTTING RANGE": 300,
             "VEHICLE CAMOUFLAGE": 1,
             "VEHICLE OPTICS": 1,
-            "SECOND ZOOM MAGNIFICATION": 3,
+            "SECOND ZOOM MAGNIFICATION": 8,
             "THIRD ZOOM MAGNIFICATION": 4
         },
         "UTILITY": {
@@ -85,10 +85,10 @@
             "MAIN ABILITY COOLDOWN": 35,
             "MAIN ABILITY DURATION": 30,
             "MAIN ABILITY HP": 240,
-            "SECOND ABILITY ENERGY COST": 25,
-            "SECOND ABILITY COOLDOWN": 30,
-            "SECOND ABILITY DURATION": 20,
-            "SECOND ABILITY HP": 240
+            "SECOND ABILITY ENERGY COST": 20,
+            "SECOND ABILITY COOLDOWN": 20,
+            "SECOND ABILITY DURATION": 12,
+            "SECOND ABILITY HP": 600
         }
     }
 }

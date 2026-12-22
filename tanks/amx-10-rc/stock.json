@@ -34,8 +34,8 @@
         "MOBILITY": {
             "FORWARD SPEED": 57.6,
             "REVERSE SPEED": 28.8,
-            "HULL TRAVERSE": 42.97,
-            "TURRET TRAVERSE SPEED": 45,
+            "HULL TRAVERSE": 48.7,
+            "TURRET TRAVERSE SPEED": 35,
             "ENGINE POWER": 70,
             "HANDBRAKE FORCE": 17.5,
             "VEHICLE LATERAL FRICTION": 1,
@@ -45,14 +45,14 @@
             "BOOST MODE REGENERATION RATE": 3.5
         },
         "SURVIVABILITY": {
-            "HIT POINTS": 2300,
+            "HIT POINTS": 2500,
             "TRACK HP": 200,
             "TRACK REPAIR TIME": 6,
             "ENGINE HP": "0",
-            "FRONTAL HULL ARMOR": "45-65",
-            "TURRET FRONTAL ARMOR": "35-100",
-            "SIDE TURRET ARMOUR": "40-50",
-            "TURRET RING ARMOR": 35,
+            "FRONTAL HULL ARMOR": "50-134",
+            "TURRET FRONTAL ARMOR": "40-100",
+            "SIDE TURRET ARMOUR": "40",
+            "TURRET RING ARMOR": 30,
             "HULL SIDE ARMOR": 42,
             "FIRE RESISTANCE": 1,
             "INCOMING DAMAGE MITIGATED BY ERA": 450,
@@ -75,8 +75,8 @@
             "SPOTTING RANGE": 300,
             "VEHICLE CAMOUFLAGE": 1.5,
             "VEHICLE OPTICS": 2,
-            "SECOND ZOOM MAGNIFICATION": 8,
-            "THIRD ZOOM MAGNIFICATION": 12
+            "SECOND ZOOM MAGNIFICATION": 6,
+            "THIRD ZOOM MAGNIFICATION": 9
         },
         "UTILITY": {
             "MAX ENERGY": 100,
@@ -85,8 +85,8 @@
             "MAIN ABILITY COOLDOWN": 25,
             "MAIN ABILITY DURATION": 10,
             "MAIN ABILITY HP": "0",
-            "SECOND ABILITY ENERGY COST": 28,
-            "SECOND ABILITY COOLDOWN": 30,
+            "SECOND ABILITY ENERGY COST": 25,
+            "SECOND ABILITY COOLDOWN": 25,
             "SECOND ABILITY DURATION": "0",
             "SECOND ABILITY HP": "0"
         }

@@ -19,7 +19,7 @@
             "ACCURACY MAX": 1.5,
             "ACCURACY DURING TURRET TRAVERSE": 1.43,
             "OPTIMAL RANGE": 0,
-            "AMMO CRIT MODIFIER": 2.3,
+            "AMMO CRIT MODIFIER": 1.9,
             "DAMAGE REDUCTION BEYOND OPTIMAL": 0,
             "ENGINE CRIT MODIFIER": 1.5,
             "FALLOFF DISTANCE": 0,
@@ -32,10 +32,10 @@
             "TIME BETWEEN SHOTS": 4.5
         },
         "MOBILITY": {
-            "FORWARD SPEED": 64.8,
+            "FORWARD SPEED": 61.2,
             "REVERSE SPEED": 22.32,
-            "HULL TRAVERSE": 35.81,
-            "TURRET TRAVERSE SPEED": 55,
+            "HULL TRAVERSE": 28.65,
+            "TURRET TRAVERSE SPEED": 35,
             "ENGINE POWER": 45,
             "HANDBRAKE FORCE": 17.5,
             "VEHICLE LATERAL FRICTION": 1,
@@ -45,13 +45,13 @@
             "BOOST MODE REGENERATION RATE": 3.5
         },
         "SURVIVABILITY": {
-            "HIT POINTS": 2050,
+            "HIT POINTS": 2250,
             "TRACK HP": 600,
             "TRACK REPAIR TIME": 4,
             "ENGINE HP": "0",
-            "FRONTAL HULL ARMOR": "25-75",
+            "FRONTAL HULL ARMOR": "70-92",
             "TURRET FRONTAL ARMOR": "28-230",
-            "SIDE TURRET ARMOUR": "50-230",
+            "SIDE TURRET ARMOUR": "50",
             "TURRET RING ARMOR": 15,
             "HULL SIDE ARMOR": 50,
             "FIRE RESISTANCE": 1,
@@ -75,19 +75,19 @@
             "SPOTTING RANGE": 300,
             "VEHICLE CAMOUFLAGE": 0.5,
             "VEHICLE OPTICS": 1,
-            "SECOND ZOOM MAGNIFICATION": 10,
-            "THIRD ZOOM MAGNIFICATION": 14
+            "SECOND ZOOM MAGNIFICATION": 6,
+            "THIRD ZOOM MAGNIFICATION": 9
         },
         "UTILITY": {
             "MAX ENERGY": 100,
             "ENERGY REGENERATION": 0.5,
             "MAIN ABILITY ENERGY COST": 25,
-            "MAIN ABILITY COOLDOWN": 25,
-            "MAIN ABILITY DURATION": 10,
+            "MAIN ABILITY COOLDOWN": 20,
+            "MAIN ABILITY DURATION": 20,
             "MAIN ABILITY HP": "0",
             "SECOND ABILITY ENERGY COST": 25,
             "SECOND ABILITY COOLDOWN": 25,
-            "SECOND ABILITY DURATION": 15,
+            "SECOND ABILITY DURATION": 10,
             "SECOND ABILITY HP": "0"
         }
     }
